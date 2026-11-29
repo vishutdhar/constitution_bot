@@ -6941,5 +6941,18 @@
     "media_kind": "text",
     "url": "https://x.com/USC1787/status/2126773142987354397",
     "error": null
+  },
+  {
+    "timestamp": "2026-11-29T01:14:28.296096+00:00",
+    "day": 55,
+    "section": "Amendment X (1791)",
+    "platform": "X (Twitter)",
+    "slot": "night",
+    "success": true,
+    "partial": false,
+    "uncertain": false,
+    "media_kind": "video",
+    "url": "https://x.com/USC1787/status/2126847224164606358",
+    "error": null
   }
 ]
