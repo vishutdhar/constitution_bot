@@ -7110,5 +7110,18 @@
     "media_kind": "video",
     "url": "https://x.com/USC1787/status/2128588058140217498",
     "error": "Forbidden: 403 Forbidden\nThis account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2. | status=403 | body='{\"detail\":\"This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}' | api_messages=['This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.']"
+  },
+  {
+    "timestamp": "2026-12-04T20:59:53.287452+00:00",
+    "day": 60,
+    "section": "Amendment XIV, Section 1 (1868)",
+    "platform": "X (Twitter)",
+    "slot": "morning",
+    "success": false,
+    "partial": false,
+    "uncertain": false,
+    "media_kind": "text",
+    "url": null,
+    "error": "Forbidden: 403 Forbidden\nThis account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2. | status=403 | body='{\"detail\":\"This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}' | api_messages=['This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.']"
   }
 ]
