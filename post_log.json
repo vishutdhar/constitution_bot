@@ -7370,5 +7370,18 @@
     "media_kind": "image",
     "url": "https://x.com/USC1787/status/2131301580880097319",
     "error": null
+  },
+  {
+    "timestamp": "2026-12-11T10:11:52.952775+00:00",
+    "day": 67,
+    "section": "Amendment XIX (1920)",
+    "platform": "X (Twitter)",
+    "slot": "night",
+    "success": true,
+    "partial": false,
+    "uncertain": false,
+    "media_kind": "video",
+    "url": "https://x.com/USC1787/status/2131331122361503975",
+    "error": null
   }
 ]
