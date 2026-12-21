@@ -7760,5 +7760,18 @@
     "media_kind": "text",
     "url": "https://x.com/USC1787/status/2135120695185297463",
     "error": null
+  },
+  {
+    "timestamp": "2026-12-21T23:16:05.044536+00:00",
+    "day": 77,
+    "section": "Amendment XXVII (1992)",
+    "platform": "X (Twitter)",
+    "slot": "afternoon",
+    "success": true,
+    "partial": false,
+    "uncertain": false,
+    "media_kind": "image",
+    "url": "https://x.com/USC1787/status/2135152351090524411",
+    "error": null
   }
 ]
