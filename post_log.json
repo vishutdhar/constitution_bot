@@ -7773,5 +7773,18 @@
     "media_kind": "image",
     "url": "https://x.com/USC1787/status/2135152351090524411",
     "error": null
+  },
+  {
+    "timestamp": "2026-12-22T02:06:43.983315+00:00",
+    "day": 1,
+    "section": "Preamble",
+    "platform": "X (Twitter)",
+    "slot": "night",
+    "success": true,
+    "partial": true,
+    "uncertain": false,
+    "media_kind": "video",
+    "url": "https://x.com/USC1787/status/2135195297655693433",
+    "error": "Forbidden: 403 Forbidden\nThis account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2. | status=403 | body='{\"detail\":\"This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.\",\"status\":403,\"title\":\"Forbidden\",\"type\":\"about:blank\"}' | api_messages=['This account cannot create Posts longer than 280 characters. Shorten the text, or subscribe to X Premium to create longer Posts. A link counts as 23 characters and an emoji as 2.']"
   }
 ]
