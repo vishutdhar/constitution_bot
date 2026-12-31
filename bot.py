@@ -78,7 +78,7 @@ HASHTAGS = "#USConstitution #Constitution"
 # Reply character limit — controls when body text gets split across replies.
 # Free tier: 280 | Premium: 4000 (one clean reply, no splits)
 # ---------------------------------------------------------------------------
-REPLY_CHAR_LIMIT = 4000
+REPLY_CHAR_LIMIT = 280
 
 
 # ---------------------------------------------------------------------------
